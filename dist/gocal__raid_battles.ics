@@ -30,14 +30,14 @@ END:VTIMEZONE
 BEGIN:VTIMEZONE
 TZID:UTC
 BEGIN:STANDARD
-DTSTART:20260319T140851
+DTSTART:20260320T185949
 TZOFFSETFROM:+0000
 TZOFFSETTO:+0000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:mega-gengar-in-mega-raids-december-2026
-DTSTAMP:20261214T140851Z
+DTSTAMP:20261215T185949Z
 SUMMARY:Mega Gengar in Mega Raids
 DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/events
  /mega-gengar-in-mega-raids-december-2026/
@@ -53,7 +53,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-champions-celebration-5-star-raid-battles-december-2026
-DTSTAMP:20261214T140851Z
+DTSTAMP:20261215T185949Z
 SUMMARY:Pokémon Champions Celebration 5-star Raid Battles
 DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/events
  /pokemon-champions-celebration-5-star-raid-battles-december-2026/
@@ -71,7 +71,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ho-oh-in-5-star-raid-battles-december-2026
-DTSTAMP:20261214T140851Z
+DTSTAMP:20261215T185949Z
 SUMMARY:Ho-Oh in 5-star Raid Battles
 DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/events
  /ho-oh-in-5-star-raid-battles-december-2026/
@@ -87,7 +87,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-skarmory-in-mega-raids-december-2026
-DTSTAMP:20261214T140851Z
+DTSTAMP:20261215T185949Z
 SUMMARY:Mega Skarmory in Mega Raids
 DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/events
  /mega-skarmory-in-mega-raids-december-2026/
@@ -103,7 +103,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lugia-in-5-star-raid-battles-december-2026
-DTSTAMP:20261214T140851Z
+DTSTAMP:20261215T185949Z
 SUMMARY:Lugia in 5-star Raid Battles
 DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/events
  /lugia-in-5-star-raid-battles-december-2026/
@@ -119,7 +119,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-glalie-in-mega-raids-december-2026
-DTSTAMP:20261214T140851Z
+DTSTAMP:20261215T185949Z
 SUMMARY:Mega Glalie in Mega Raids
 DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/events
  /mega-glalie-in-mega-raids-december-2026/
@@ -135,7 +135,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:shadow-dialga-in-shadow-raids-december-2026
-DTSTAMP:20261214T140851Z
+DTSTAMP:20261215T185949Z
 SUMMARY:Shadow Dialga in Shadow Raids
 DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/events
  /shadow-dialga-in-shadow-raids-december-2026/
@@ -152,7 +152,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-falinks-in-mega-raids-december-2026
-DTSTAMP:20261214T140851Z
+DTSTAMP:20261215T185949Z
 SUMMARY:Mega Falinks in Mega Raids
 DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/events
  /mega-falinks-in-mega-raids-december-2026/
@@ -169,7 +169,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tornadus-thundurus-landorus-therian-formes-in-5-star-raid-battles-decem
  ber-2026
-DTSTAMP:20261214T140851Z
+DTSTAMP:20261215T185949Z
 SUMMARY:Tornadus\, Thundurus\, and Landorus (Therian Formes) in 5-star Raid
   Battles
 DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/events
@@ -185,6 +185,123 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Tornadus\, Thundurus\, and Landorus (Therian Formes) in 5-star 
  Raid Battles
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mega-latios-in-mega-raids-january-2027
+DTSTAMP:20261215T185949Z
+SUMMARY:Mega Latios in Mega Raids
+DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/events
+ /mega-latios-in-mega-raids-january-2027/
+URL:https://leekduck.com/events/mega-latios-in-mega-raids-january-2027/
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/mega-latios-mega
+ -latias.jpg
+DTSTART;TZID=Europe/Helsinki;VALUE=DATE:20270106
+DTEND;TZID=Europe/Helsinki;VALUE=DATE:20270112
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mega Latios in Mega Raids
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mega-latias-in-mega-raids-january-2027
+DTSTAMP:20261215T185949Z
+SUMMARY:Mega Latias in Mega Raids
+DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/events
+ /mega-latias-in-mega-raids-january-2027/
+URL:https://leekduck.com/events/mega-latias-in-mega-raids-january-2027/
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/mega-latios-mega
+ -latias.jpg
+DTSTART;TZID=Europe/Helsinki;VALUE=DATE:20270113
+DTEND;TZID=Europe/Helsinki;VALUE=DATE:20270119
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mega Latias in Mega Raids
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mega-mawile-in-mega-raids-january-2027
+DTSTAMP:20261215T185949Z
+SUMMARY:Mega Mawile in Mega Raids
+DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/events
+ /mega-mawile-in-mega-raids-january-2027/
+URL:https://leekduck.com/events/mega-mawile-in-mega-raids-january-2027/
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/mega-default.jpg
+DTSTART;TZID=Europe/Helsinki;VALUE=DATE:20270120
+DTEND;TZID=Europe/Helsinki;VALUE=DATE:20270126
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mega Mawile in Mega Raids
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:raikou-entei-suicune-in-5-star-raid-battles-january-2027
+DTSTAMP:20261215T185949Z
+SUMMARY:Raikou\, Entei\, and Suicune in 5-star Raid Battles
+DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/events
+ /raikou-entei-suicune-in-5-star-raid-battles-january-2027/
+URL:https://leekduck.com/events/raikou-entei-suicune-in-5-star-raid-battles
+ -january-2027/
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/ultrabonusbeasts
+ .jpg
+DTSTART;TZID=Europe/Helsinki;VALUE=DATE:20270120
+DTEND;TZID=Europe/Helsinki;VALUE=DATE:20270126
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Raikou\, Entei\, and Suicune in 5-star Raid Battles
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:shadow-palkia-in-shadow-raids-january-2027
+DTSTAMP:20261215T185949Z
+SUMMARY:Shadow Palkia in Shadow Raids
+DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/events
+ /shadow-palkia-in-shadow-raids-january-2027/
+URL:https://leekduck.com/events/shadow-palkia-in-shadow-raids-january-2027/
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/palkiaraid.jpg
+DTSTART;TZID=Europe/Helsinki;VALUE=DATE:20270106
+DTEND;TZID=Europe/Helsinki;VALUE=DATE:20270202
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Shadow Palkia in Shadow Raids
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mega-steelix-in-mega-raids-january-2027
+DTSTAMP:20261215T185949Z
+SUMMARY:Mega Steelix in Mega Raids
+DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/events
+ /mega-steelix-in-mega-raids-january-2027/
+URL:https://leekduck.com/events/mega-steelix-in-mega-raids-january-2027/
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/mega-default.jpg
+DTSTART;TZID=Europe/Helsinki;VALUE=DATE:20270127
+DTEND;TZID=Europe/Helsinki;VALUE=DATE:20270202
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mega Steelix in Mega Raids
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reshiram-in-5-star-raid-battles-january-2027
+DTSTAMP:20261215T185949Z
+SUMMARY:Reshiram in 5-star Raid Battles
+DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/events
+ /reshiram-in-5-star-raid-battles-january-2027/
+URL:https://leekduck.com/events/reshiram-in-5-star-raid-battles-january-202
+ 7/
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/reshiram.jpg
+DTSTART;TZID=Europe/Helsinki;VALUE=DATE:20270127
+DTEND;TZID=Europe/Helsinki;VALUE=DATE:20270202
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reshiram in 5-star Raid Battles
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT

@@ -30,31 +30,14 @@ END:VTIMEZONE
 BEGIN:VTIMEZONE
 TZID:UTC
 BEGIN:STANDARD
-DTSTART:20260319T140851
+DTSTART:20260320T185949
 TZOFFSETFROM:+0000
 TZOFFSETTO:+0000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:max-mondays-2026-12-14
-DTSTAMP:20261214T140851Z
-SUMMARY:Dynamax Eevee during Max Monday
-DESCRIPTION:Starts at 06:00\, ends at 21:00.\n\nhttps://leekduck.com/events
- /max-mondays-2026-12-14/
-URL:https://leekduck.com/events/max-mondays-2026-12-14/
-IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/max-battles-kant
- o.jpg
-DTSTART;TZID=Europe/Helsinki:20261214T060000
-DTEND;TZID=Europe/Helsinki:20261214T210000
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Dynamax Eevee during Max Monday
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:max-mondays-2026-12-21
-DTSTAMP:20261214T140851Z
+DTSTAMP:20261215T185949Z
 SUMMARY:Dynamax Alolan Sandshrew during Max Monday
 DESCRIPTION:Starts at 06:00\, ends at 21:00.\n\nhttps://leekduck.com/events
  /max-mondays-2026-12-21/
@@ -71,7 +54,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2026-12-28
-DTSTAMP:20261214T140851Z
+DTSTAMP:20261215T185949Z
 SUMMARY:Dynamax Magikarp during Max Monday
 DESCRIPTION:Starts at 06:00\, ends at 21:00.\n\nhttps://leekduck.com/events
  /max-mondays-2026-12-28/
@@ -83,6 +66,74 @@ DTEND;TZID=Europe/Helsinki:20261228T210000
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Dynamax Magikarp during Max Monday
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:max-mondays-2027-01-04
+DTSTAMP:20261215T185949Z
+SUMMARY:Dynamax Roggenrola during Max Monday
+DESCRIPTION:Starts at 06:00\, ends at 21:00.\n\nhttps://leekduck.com/events
+ /max-mondays-2027-01-04/
+URL:https://leekduck.com/events/max-mondays-2027-01-04/
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/max-battles-kant
+ o.jpg
+DTSTART;TZID=Europe/Helsinki:20270104T060000
+DTEND;TZID=Europe/Helsinki:20270104T210000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dynamax Roggenrola during Max Monday
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:max-mondays-2027-01-11
+DTSTAMP:20261215T185949Z
+SUMMARY:Dynamax Slowpoke during Max Monday
+DESCRIPTION:Starts at 06:00\, ends at 21:00.\n\nhttps://leekduck.com/events
+ /max-mondays-2027-01-11/
+URL:https://leekduck.com/events/max-mondays-2027-01-11/
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/max-battles-kant
+ o.jpg
+DTSTART;TZID=Europe/Helsinki:20270111T060000
+DTEND;TZID=Europe/Helsinki:20270111T210000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dynamax Slowpoke during Max Monday
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:max-mondays-2027-01-18
+DTSTAMP:20261215T185949Z
+SUMMARY:Dynamax Mareanie during Max Monday
+DESCRIPTION:Starts at 06:00\, ends at 21:00.\n\nhttps://leekduck.com/events
+ /max-mondays-2027-01-18/
+URL:https://leekduck.com/events/max-mondays-2027-01-18/
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/max-battles-kant
+ o.jpg
+DTSTART;TZID=Europe/Helsinki:20270118T060000
+DTEND;TZID=Europe/Helsinki:20270118T210000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dynamax Mareanie during Max Monday
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:max-mondays-2027-01-25
+DTSTAMP:20261215T185949Z
+SUMMARY:Dynamax Trapinch during Max Monday
+DESCRIPTION:Starts at 06:00\, ends at 21:00.\n\nhttps://leekduck.com/events
+ /max-mondays-2027-01-25/
+URL:https://leekduck.com/events/max-mondays-2027-01-25/
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/max-battles-kant
+ o.jpg
+DTSTART;TZID=Europe/Helsinki:20270125T060000
+DTEND;TZID=Europe/Helsinki:20270125T210000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dynamax Trapinch during Max Monday
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
