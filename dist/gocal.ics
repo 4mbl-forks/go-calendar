@@ -10,22 +10,6 @@ X-WR-CALDESC:All Pokémon GO events\, in your local time\, auto-updated and
 REFRESH-INTERVAL;VALUE=DURATION:PT1440M
 X-PUBLISHED-TTL:PT1440M
 BEGIN:VTIMEZONE
-TZID:Z
-BEGIN:STANDARD
-DTSTART:20260313T210000
-TZOFFSETFROM:+0000
-TZOFFSETTO:+0000
-END:STANDARD
-END:VTIMEZONE
-BEGIN:VTIMEZONE
-TZID:UTC
-BEGIN:STANDARD
-DTSTART:20260321T112513
-TZOFFSETFROM:+0000
-TZOFFSETTO:+0000
-END:STANDARD
-END:VTIMEZONE
-BEGIN:VTIMEZONE
 TZID:Europe/Helsinki
 BEGIN:DAYLIGHT
 DTSTART:20260329T020000
@@ -48,65 +32,25 @@ TZOFFSETFROM:+0300
 TZOFFSETTO:+0200
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:gbl-daydream-destinations_great-league-mega-edition_mountain-cup-great-
- league-edition
-DTSTAMP:20261216T112513Z
-SUMMARY:Great League: Mega Edition and Mountain Cup: Great League Edition |
-  Daydream Destinations
-DESCRIPTION:Starts at 21:00\, ends at 21:00.\n\nhttps://leekduck.com/events
- /gbl-daydream-destinations_great-league-mega-edition_mountain-cup-great-le
- ague-edition/
-URL:https://leekduck.com/events/gbl-daydream-destinations_great-league-mega
- -edition_mountain-cup-great-league-edition/
-IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/gobattle-greatle
- ague-key.jpg
-DTSTART;TZID=Z;VALUE=DATE:20261208
-DTEND;TZID=Z;VALUE=DATE:20261215
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Great League: Mega Edition and Mountain Cup: Great League Editi
- on | Daydream Destinations
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:mega-gengar-in-mega-raids-december-2026
-DTSTAMP:20261216T112513Z
-SUMMARY:Mega Gengar in Mega Raids
-DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/events
- /mega-gengar-in-mega-raids-december-2026/
-URL:https://leekduck.com/events/mega-gengar-in-mega-raids-december-2026/
-IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/mega-default.jpg
-DTSTART;TZID=Europe/Helsinki;VALUE=DATE:20261209
-DTEND;TZID=Europe/Helsinki;VALUE=DATE:20261215
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Mega Gengar in Mega Raids
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:pokemon-champions-celebration-5-star-raid-battles-december-2026
-DTSTAMP:20261216T112513Z
-SUMMARY:Pokémon Champions Celebration 5-star Raid Battles
-DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/events
- /pokemon-champions-celebration-5-star-raid-battles-december-2026/
-URL:https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-b
- attles-december-2026/
-IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/events-default-i
- mg.jpg
-DTSTART;TZID=Europe/Helsinki;VALUE=DATE:20261209
-DTEND;TZID=Europe/Helsinki;VALUE=DATE:20261215
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Pokémon Champions Celebration 5-star Raid Battles
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
+BEGIN:VTIMEZONE
+TZID:UTC
+BEGIN:STANDARD
+DTSTART:20260322T051240
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0000
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VTIMEZONE
+TZID:Z
+BEGIN:STANDARD
+DTSTART:20260320T210000
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0000
+END:STANDARD
+END:VTIMEZONE
 BEGIN:VEVENT
 UID:raidhour20261216
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Ho-Oh Raid Hour
 DESCRIPTION:Starts at 18:00\, ends at 19:00.\n\nhttps://leekduck.com/events
  /raidhour20261216/
@@ -122,7 +66,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-geminids-2026
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Minior Showers: Geminids 2026
 DESCRIPTION:Starts at 17:00\, ends at 23:59.\n\nhttps://leekduck.com/events
  /minior-showers-geminids-2026/
@@ -139,7 +83,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2026-12-17
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Bergmite Spotlight Hour
 DESCRIPTION:Starts at 18:00\, ends at 19:00.\n\nhttps://leekduck.com/events
  /pokemonspotlighthour2026-12-17/
@@ -156,7 +100,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:clone-special-raid-day-2026
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Clone Special Raid Day
 DESCRIPTION:Starts at 00:00\, ends at 23:59.\n\nhttps://leekduck.com/events
  /clone-special-raid-day-2026/
@@ -173,7 +117,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:choose-your-path-daydream-destinations-2026-12-15
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Choose Your Path: Daydream Destinations (December 15\, 2026)
 DESCRIPTION:Starts at 10:00\, ends at 20:00.\n\nhttps://leekduck.com/events
  /choose-your-path-daydream-destinations-2026-12-15/
@@ -191,7 +135,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2026-12-21
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Dynamax Alolan Sandshrew during Max Monday
 DESCRIPTION:Starts at 06:00\, ends at 21:00.\n\nhttps://leekduck.com/events
  /max-mondays-2026-12-21/
@@ -209,7 +153,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_ultra-league-mega-edition_holiday-cup-great-l
  eague-edition
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Ultra League: Mega Edition and Holiday Cup: Great League Edition | 
  Daydream Destinations
 DESCRIPTION:Starts at 21:00\, ends at 21:00.\n\nhttps://leekduck.com/events
@@ -230,7 +174,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ho-oh-in-5-star-raid-battles-december-2026
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Ho-Oh in 5-star Raid Battles
 DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/events
  /ho-oh-in-5-star-raid-battles-december-2026/
@@ -246,7 +190,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-skarmory-in-mega-raids-december-2026
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Mega Skarmory in Mega Raids
 DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/events
  /mega-skarmory-in-mega-raids-december-2026/
@@ -262,7 +206,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20261223
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Lugia Raid Hour
 DESCRIPTION:Starts at 18:00\, ends at 19:00.\n\nhttps://leekduck.com/events
  /raidhour20261223/
@@ -278,7 +222,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2026-12-24
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Delibird Spotlight Hour
 DESCRIPTION:Starts at 18:00\, ends at 19:00.\n\nhttps://leekduck.com/events
  /pokemonspotlighthour2026-12-24/
@@ -295,7 +239,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:chingling-hatch-day-2026
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Chingling Hatch Day
 DESCRIPTION:Starts at 11:00\, ends at 17:00.\n\nhttps://leekduck.com/events
  /chingling-hatch-day-2026/
@@ -312,7 +256,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:winter-holiday-2026
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Winter Holiday 2026
 DESCRIPTION:Starts at 10:00\, ends at 20:00.\n\nhttps://leekduck.com/events
  /winter-holiday-2026/
@@ -329,7 +273,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-gift-timed-research
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Holiday Gift Timed Research
 DESCRIPTION:Starts at 00:00\, ends at 20:00.\n\nhttps://leekduck.com/events
  /holiday-gift-timed-research/
@@ -346,7 +290,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2026-12-28
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Dynamax Magikarp during Max Monday
 DESCRIPTION:Starts at 06:00\, ends at 21:00.\n\nhttps://leekduck.com/events
  /max-mondays-2026-12-28/
@@ -364,7 +308,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_master-league-mega-edition_holiday-cup-great-
  league-edition
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Master League: Mega Edition and Holiday Cup: Great League Edition |
   Daydream Destinations
 DESCRIPTION:Starts at 21:00\, ends at 21:00.\n\nhttps://leekduck.com/events
@@ -385,7 +329,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lugia-in-5-star-raid-battles-december-2026
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Lugia in 5-star Raid Battles
 DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/events
  /lugia-in-5-star-raid-battles-december-2026/
@@ -401,7 +345,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-glalie-in-mega-raids-december-2026
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Mega Glalie in Mega Raids
 DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/events
  /mega-glalie-in-mega-raids-december-2026/
@@ -417,7 +361,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20261230
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Tornadus (Therian Forme)\, Thundurus (Therian Forme)\, and Landorus
   (Therian Forme) Raid Hour
 DESCRIPTION:Starts at 18:00\, ends at 19:00.\n\nhttps://leekduck.com/events
@@ -435,7 +379,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2026-12-31
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Plusle and Minun Spotlight Hour
 DESCRIPTION:Starts at 18:00\, ends at 19:00.\n\nhttps://leekduck.com/events
  /pokemonspotlighthour2026-12-31/
@@ -452,7 +396,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:duolingo-timed-research-2026
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Pokémon GO and Duolingo Timed Research
 DESCRIPTION:Starts at 10:00\, ends at 23:59.\n\nhttps://leekduck.com/events
  /duolingo-timed-research-2026/
@@ -470,7 +414,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:january-communitydayclassic2027
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Treecko Community Day Classic
 DESCRIPTION:Starts at 14:00\, ends at 17:00.\n\nhttps://leekduck.com/events
  /january-communitydayclassic2027/
@@ -488,7 +432,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:earn-xp-every-day
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Earn XP Every Day
 DESCRIPTION:Starts at 10:00\, ends at 10:00.\n\nhttps://leekduck.com/events
  /earn-xp-every-day/
@@ -505,7 +449,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:new-years-2027
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:New Year's 2027
 DESCRIPTION:Starts at 10:00\, ends at 20:00.\n\nhttps://leekduck.com/events
  /new-years-2027/
@@ -522,7 +466,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2027-01-04
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Dynamax Roggenrola during Max Monday
 DESCRIPTION:Starts at 06:00\, ends at 21:00.\n\nhttps://leekduck.com/events
  /max-mondays-2027-01-04/
@@ -539,7 +483,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:go-pass-december-2026
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:GO Pass: December
 DESCRIPTION:Starts at 10:00\, ends at 10:00.\n\nhttps://leekduck.com/events
  /go-pass-december-2026/
@@ -557,7 +501,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-e
  dition_master-league-mega-edition-split-2
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Great League: Mega Edition\, Ultra League: Mega Edition\, and Maste
  r League: Mega Edition | Daydream Destinations
 DESCRIPTION:Starts at 21:00\, ends at 21:00.\n\nhttps://leekduck.com/events
@@ -578,7 +522,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:shadow-dialga-in-shadow-raids-december-2026
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Shadow Dialga in Shadow Raids
 DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/events
  /shadow-dialga-in-shadow-raids-december-2026/
@@ -595,7 +539,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-falinks-in-mega-raids-december-2026
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Mega Falinks in Mega Raids
 DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/events
  /mega-falinks-in-mega-raids-december-2026/
@@ -612,7 +556,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tornadus-thundurus-landorus-therian-formes-in-5-star-raid-battles-decem
  ber-2026
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Tornadus\, Thundurus\, and Landorus (Therian Formes) in 5-star Raid
   Battles
 DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/events
@@ -633,7 +577,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20270106
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Mega Latios Raid Hour
 DESCRIPTION:Starts at 18:00\, ends at 19:00.\n\nhttps://leekduck.com/events
  /raidhour20270106/
@@ -649,7 +593,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2027-01-07
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Machop Spotlight Hour
 DESCRIPTION:Starts at 18:00\, ends at 19:00.\n\nhttps://leekduck.com/events
  /pokemonspotlighthour2027-01-07/
@@ -666,7 +610,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:super-mega-raid-day-january-2027
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Super Mega Raid Day
 DESCRIPTION:Starts at 14:00\, ends at 17:00.\n\nhttps://leekduck.com/events
  /super-mega-raid-day-january-2027/
@@ -683,7 +627,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:winter-marathon-warming-up-2027
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Winter Marathon: Warming Up
 DESCRIPTION:Starts at 10:00\, ends at 20:00.\n\nhttps://leekduck.com/events
  /winter-marathon-warming-up-2027/
@@ -701,7 +645,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2027-01-11
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Dynamax Slowpoke during Max Monday
 DESCRIPTION:Starts at 06:00\, ends at 21:00.\n\nhttps://leekduck.com/events
  /max-mondays-2027-01-11/
@@ -719,7 +663,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_great-league-mega-edition_fighting-cup-great-
  league-edition
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Great League: Mega Edition and Fighting Cup: Great League Edition |
   Daydream Destinations
 DESCRIPTION:Starts at 21:00\, ends at 21:00.\n\nhttps://leekduck.com/events
@@ -740,7 +684,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-latios-in-mega-raids-january-2027
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Mega Latios in Mega Raids
 DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/events
  /mega-latios-in-mega-raids-january-2027/
@@ -757,7 +701,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20270113
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Mega Latias Raid Hour
 DESCRIPTION:Starts at 18:00\, ends at 19:00.\n\nhttps://leekduck.com/events
  /raidhour20270113/
@@ -773,7 +717,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2027-01-14
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Shroomish Spotlight Hour
 DESCRIPTION:Starts at 18:00\, ends at 19:00.\n\nhttps://leekduck.com/events
  /pokemonspotlighthour2027-01-14/
@@ -790,7 +734,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-x-adidas-2026
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:adidas × Pokémon Timed Research
 DESCRIPTION:Starts at 10:00\, ends at 20:00.\n\nhttps://leekduck.com/events
  /pokemon-x-adidas-2026/
@@ -807,7 +751,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:january-communityday2027
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Charcadet Community Day
 DESCRIPTION:Starts at 14:00\, ends at 17:00.\n\nhttps://leekduck.com/events
  /january-communityday2027/
@@ -824,7 +768,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:choose-your-path-daydream-destinations-2027-01-12
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Choose Your Path: Daydream Destinations (January 12\, 2027)
 DESCRIPTION:Starts at 10:00\, ends at 20:00.\n\nhttps://leekduck.com/events
  /choose-your-path-daydream-destinations-2027-01-12/
@@ -842,7 +786,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2027-01-18
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Dynamax Mareanie during Max Monday
 DESCRIPTION:Starts at 06:00\, ends at 21:00.\n\nhttps://leekduck.com/events
  /max-mondays-2027-01-18/
@@ -860,7 +804,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_ultra-league-mega-edition_jungle-cup-great-le
  ague-edition
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Ultra League: Mega Edition and Jungle Cup: Great League Edition | D
  aydream Destinations
 DESCRIPTION:Starts at 21:00\, ends at 21:00.\n\nhttps://leekduck.com/events
@@ -881,7 +825,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-latias-in-mega-raids-january-2027
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Mega Latias in Mega Raids
 DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/events
  /mega-latias-in-mega-raids-january-2027/
@@ -898,7 +842,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20270120
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Raikou\, Entei\, and Suicune Raid Hour
 DESCRIPTION:Starts at 18:00\, ends at 19:00.\n\nhttps://leekduck.com/events
  /raidhour20270120/
@@ -914,7 +858,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2027-01-21
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Goldeen\, Remoraid\, and Finneon Spotlight Hour
 DESCRIPTION:Starts at 18:00\, ends at 19:00.\n\nhttps://leekduck.com/events
  /pokemonspotlighthour2027-01-21/
@@ -931,7 +875,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:max-battle-day-january-2027
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Max Battle Day
 DESCRIPTION:Starts at 14:00\, ends at 17:00.\n\nhttps://leekduck.com/events
  /max-battle-day-january-2027/
@@ -948,7 +892,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gone-fishing-2027
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Gone Fishing
 DESCRIPTION:Starts at 10:00\, ends at 20:00.\n\nhttps://leekduck.com/events
  /gone-fishing-2027/
@@ -965,7 +909,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2027-01-25
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Dynamax Trapinch during Max Monday
 DESCRIPTION:Starts at 06:00\, ends at 21:00.\n\nhttps://leekduck.com/events
  /max-mondays-2027-01-25/
@@ -982,7 +926,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_master-league-mega-edition_master-league
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Master League: Mega Edition and Master League | Daydream Destinatio
  ns
 DESCRIPTION:Starts at 21:00\, ends at 21:00.\n\nhttps://leekduck.com/events
@@ -1002,7 +946,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-mawile-in-mega-raids-january-2027
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Mega Mawile in Mega Raids
 DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/events
  /mega-mawile-in-mega-raids-january-2027/
@@ -1018,7 +962,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:raikou-entei-suicune-in-5-star-raid-battles-january-2027
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Raikou\, Entei\, and Suicune in 5-star Raid Battles
 DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/events
  /raikou-entei-suicune-in-5-star-raid-battles-january-2027/
@@ -1036,7 +980,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20270127
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Reshiram Raid Hour
 DESCRIPTION:Starts at 18:00\, ends at 19:00.\n\nhttps://leekduck.com/events
  /raidhour20270127/
@@ -1052,7 +996,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2027-01-28
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Stunky Spotlight Hour
 DESCRIPTION:Starts at 18:00\, ends at 19:00.\n\nhttps://leekduck.com/events
  /pokemonspotlighthour2027-01-28/
@@ -1069,7 +1013,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:super-mega-raid-day-january-30-2027
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Super Mega Raid Day
 DESCRIPTION:Starts at 14:00\, ends at 17:00.\n\nhttps://leekduck.com/events
  /super-mega-raid-day-january-30-2027/
@@ -1086,7 +1030,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:choose-your-path-daydream-destinations-2027-01-26
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Choose Your Path: Daydream Destinations (January 26\, 2027)
 DESCRIPTION:Starts at 10:00\, ends at 20:00.\n\nhttps://leekduck.com/events
  /choose-your-path-daydream-destinations-2027-01-26/
@@ -1105,7 +1049,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-e
  dition_master-league-mega-edition-split-3
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Great League: Mega Edition\, Ultra League: Mega Edition\, and Maste
  r League: Mega Edition | Daydream Destinations
 DESCRIPTION:Starts at 21:00\, ends at 21:00.\n\nhttps://leekduck.com/events
@@ -1126,7 +1070,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:shadow-palkia-in-shadow-raids-january-2027
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Shadow Palkia in Shadow Raids
 DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/events
  /shadow-palkia-in-shadow-raids-january-2027/
@@ -1142,7 +1086,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-steelix-in-mega-raids-january-2027
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Mega Steelix in Mega Raids
 DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/events
  /mega-steelix-in-mega-raids-january-2027/
@@ -1158,7 +1102,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:reshiram-in-5-star-raid-battles-january-2027
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Reshiram in 5-star Raid Battles
 DESCRIPTION:Starts at 06:00\, ends at 22:00.\n\nhttps://leekduck.com/events
  /reshiram-in-5-star-raid-battles-january-2027/
@@ -1175,7 +1119,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:february-communityday2027
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:February Community Day
 DESCRIPTION:Starts at 14:00\, ends at 17:00.\n\nhttps://leekduck.com/events
  /february-communityday2027/
@@ -1191,7 +1135,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_great-league-mega-edition_master-league
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Great League: Mega Edition and Master League | Daydream Destination
  s
 DESCRIPTION:Starts at 21:00\, ends at 21:00.\n\nhttps://leekduck.com/events
@@ -1211,7 +1155,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:raid-day-february-2027
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Raid Day
 DESCRIPTION:Starts at 14:00\, ends at 17:00.\n\nhttps://leekduck.com/events
  /raid-day-february-2027/
@@ -1229,7 +1173,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_ultra-league-mega-edition_love-cup-great-leag
  ue-edition_2027-go-euic-cup
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Ultra League: Mega Edition\, Love Cup: Great League Edition\, and 2
  027 GO EUIC Cup | Daydream Destinations
 DESCRIPTION:Starts at 21:00\, ends at 21:00.\n\nhttps://leekduck.com/events
@@ -1250,7 +1194,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-go-tour-alola-kaohsiung-2027
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Pokémon GO Tour: Alola - Kaohsiung 2027
 DESCRIPTION:Starts at 01:00\, ends at 09:00.\n\nhttps://leekduck.com/events
  /pokemon-go-tour-alola-kaohsiung-2027/
@@ -1268,7 +1212,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ultra-night-pokemon-go-tour-alola-kaohsiung-2027
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Ultra Night at Pokémon GO Tour: Alola - Kaohsiung 2027
 DESCRIPTION:Starts at 09:00\, ends at 11:00.\n\nhttps://leekduck.com/events
  /ultra-night-pokemon-go-tour-alola-kaohsiung-2027/
@@ -1287,7 +1231,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-go-tour-alola-los-angeles-2027
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Pokémon GO Tour: Alola - Los Angeles 2027
 DESCRIPTION:Starts at 17:00\, ends at 01:00.\n\nhttps://leekduck.com/events
  /pokemon-go-tour-alola-los-angeles-2027/
@@ -1305,7 +1249,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:choose-your-path-daydream-destinations-2027-02-16
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Choose Your Path: Daydream Destinations (February 16\, 2027)
 DESCRIPTION:Starts at 10:00\, ends at 20:00.\n\nhttps://leekduck.com/events
  /choose-your-path-daydream-destinations-2027-02-16/
@@ -1323,7 +1267,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ultra-night-pokemon-go-tour-alola-los-angeles-2027
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Ultra Night at Pokémon GO Tour: Alola - Los Angeles 2027
 DESCRIPTION:Starts at 02:00\, ends at 04:00.\n\nhttps://leekduck.com/events
  /ultra-night-pokemon-go-tour-alola-los-angeles-2027/
@@ -1343,7 +1287,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_master-league-mega-edition_mega-catch-cup-gre
  at-league-edition_2027-go-euic-cup
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Master League: Mega Edition\, Mega Catch Cup: Great League Edition\
  , and 2027 GO EUIC Cup | Daydream Destinations
 DESCRIPTION:Starts at 21:00\, ends at 21:00.\n\nhttps://leekduck.com/events
@@ -1364,7 +1308,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-go-tour-alola-global-2027
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Pokémon GO Tour: Alola - Global 2027
 DESCRIPTION:Starts at 10:00\, ends at 18:00.\n\nhttps://leekduck.com/events
  /pokemon-go-tour-alola-global-2027/
@@ -1382,7 +1326,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:season-25-daydream-destinations
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Daydream Destinations
 DESCRIPTION:Starts at 10:00\, ends at 10:00.\n\nhttps://leekduck.com/events
  /season-25-daydream-destinations/
@@ -1401,7 +1345,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-e
  dition_master-league-mega-edition_mega-catch-cup-great-league-edition
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Great League: Mega Edition\, Ultra League: Mega Edition\, Master Le
  ague: Mega Edition\, and Mega Catch Cup: Great League Edition | Daydream D
  estinations
@@ -1425,7 +1369,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-eta-aquariids-2027
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Minior Showers: Eta Aquariids 2027
 DESCRIPTION:Starts at 17:00\, ends at 23:59.\n\nhttps://leekduck.com/events
  /minior-showers-eta-aquariids-2027/
@@ -1442,7 +1386,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-southern-delta-aquariids-2027
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Minior Showers: Southern Delta Aquariids 2027
 DESCRIPTION:Starts at 17:00\, ends at 23:59.\n\nhttps://leekduck.com/events
  /minior-showers-southern-delta-aquariids-2027/
@@ -1460,7 +1404,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-perseids-2027
-DTSTAMP:20261216T112513Z
+DTSTAMP:20261217T051240Z
 SUMMARY:Minior Showers: Perseids 2027
 DESCRIPTION:Starts at 17:00\, ends at 23:59.\n\nhttps://leekduck.com/events
  /minior-showers-perseids-2027/
