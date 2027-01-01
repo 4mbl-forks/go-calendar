@@ -25,32 +25,14 @@ END:VTIMEZONE
 BEGIN:VTIMEZONE
 TZID:UTC
 BEGIN:STANDARD
-DTSTART:20260405T053917
+DTSTART:20260406T055828
 TZOFFSETFROM:+0000
 TZOFFSETTO:+0000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:raidhour20261230
-DTSTAMP:20261231T053917Z
-SUMMARY:Tornadus (Therian Forme)\, Thundurus (Therian Forme)\, and Landorus
-  (Therian Forme) Raid Hour
-DESCRIPTION:Starts at 18:00\, ends at 19:00.\n\nhttps://leekduck.com/events
- /raidhour20261230/
-URL:https://leekduck.com/events/raidhour20261230/
-IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/raidhour.jpg
-DTSTART;TZID=Europe/Helsinki:20261230T180000
-DTEND;TZID=Europe/Helsinki:20261230T190000
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tornadus (Therian Forme)\, Thundurus (Therian Forme)\, and Land
- orus (Therian Forme) Raid Hour
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:raidhour20270106
-DTSTAMP:20261231T053917Z
+DTSTAMP:20270101T055828Z
 SUMMARY:Mega Latios Raid Hour
 DESCRIPTION:Starts at 18:00\, ends at 19:00.\n\nhttps://leekduck.com/events
  /raidhour20270106/
@@ -66,7 +48,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20270113
-DTSTAMP:20261231T053917Z
+DTSTAMP:20270101T055828Z
 SUMMARY:Mega Latias Raid Hour
 DESCRIPTION:Starts at 18:00\, ends at 19:00.\n\nhttps://leekduck.com/events
  /raidhour20270113/
@@ -82,7 +64,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20270120
-DTSTAMP:20261231T053917Z
+DTSTAMP:20270101T055828Z
 SUMMARY:Raikou\, Entei\, and Suicune Raid Hour
 DESCRIPTION:Starts at 18:00\, ends at 19:00.\n\nhttps://leekduck.com/events
  /raidhour20270120/
@@ -98,7 +80,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20270127
-DTSTAMP:20261231T053917Z
+DTSTAMP:20270101T055828Z
 SUMMARY:Reshiram Raid Hour
 DESCRIPTION:Starts at 18:00\, ends at 19:00.\n\nhttps://leekduck.com/events
  /raidhour20270127/
